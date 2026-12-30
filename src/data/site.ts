@@ -1,0 +1,25 @@
+export const ME = {
+  name: "Chikoma Sakala",
+  email: "sakalajrchikoma@gmail.com",
+  phone: "+260 974 039 280",
+  url: "https://chikoma-portfolio.vercel.app",
+  cv: "/Chikoma_Sakala_CV.pdf",
+  github: "https://github.com/Chikothe3rd",
+  linkedin: "https://www.linkedin.com/in/chikoma-sakala-8ab64429b/",
+  behance: "https://www.behance.net/zambianscout/projects",
+};
+
+export const PAGES = [
+  { href: "/", name: "Home" },
+  { href: "/projects", name: "Projects" },
+  { href: "/experience", name: "Experience" },
+  { href: "/about", name: "Skills" },
+  { href: "/contact", name: "Contact" },
+];
+
+export const ROLES = [
+  { name: "Software Engineer", proof: "I build web apps, APIs and command-line tools. Twelve are public, most with a live version you can try.", link: "See my projects", href: "/projects" },
+  { name: "IT Support", proof: "I gave Tier 1–2 support at Quest Financial Services: hardware, networks, user accounts, patching and backups.", link: "See my experience", href: "/experience" },
+  { name: "AI Enthusiast", proof: "I earned an A in Artificial Intelligence. I build with an AI assistant and use tests to check the work.", link: "See my skills", href: "/about" },
+  { name: "Digital Specialist", proof: "I tested the digital system for small-scale mining with UNDP and the Ministry of Mines, and helped launch a learning system.", link: "See my experience", href: "/experience" },
+];
