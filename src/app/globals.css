@@ -29,6 +29,15 @@ main { padding: clamp(2.2rem, 7vh, 5rem) 0 6rem; } main > h1 { font-size: clamp(
 .roles [role="tabpanel"] { border-left: 3px solid var(--green); padding-left: 1.4rem; font-size: 1.15rem; min-height: 11.5rem; display: grid; align-content: center; gap: .9rem; } .roles [role="tabpanel"] a { font-weight: 600; }
 .open { color: var(--muted); }
 
+.snippet { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; font: .9rem/1.6 ui-monospace, Menlo, Consolas, monospace; margin-top: .5rem; max-width: 26rem; }
+.snippet pre { margin: 0; padding: .9rem 1rem .5rem; font: inherit; overflow-x: auto; } .snippet pre span { display: block; width: fit-content; }
+.run { display: flex; align-items: center; gap: .9rem; padding: 0 1rem .6rem; min-height: 4rem; } .run p { color: var(--green); line-height: 1.35; } .run p span { display: block; transition: opacity .2s cubic-bezier(.23, 1, .32, 1), transform .2s cubic-bezier(.23, 1, .32, 1); }
+.run button { flex: none; min-height: 44px; padding: 0 1rem; border: 1px solid var(--line); border-radius: 6px; font-weight: 600; transition: transform .14s cubic-bezier(.23, 1, .32, 1); } .run button:hover { border-color: var(--green); color: var(--green); } .run button:active { transform: scale(.97); } .run button:disabled { color: var(--muted); border-color: var(--line); cursor: default; transform: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .snippet pre span { animation: type calc(var(--n) * 28ms) steps(var(--n)) var(--wait) backwards; } @keyframes type { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+  @starting-style { .run p span { opacity: 0; transform: translateY(6px); } }
+}
+
 .bar [role="tablist"] { display: flex; gap: 1.8rem; border-bottom: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; }
 .bar [role="tab"] { min-height: 48px; padding: 0; white-space: nowrap; color: var(--muted); border-bottom: 3px solid transparent; } .bar [role="tab"]:hover { color: var(--green); } .bar [aria-selected="true"] { color: var(--fg); font-weight: 600; border-color: var(--green); } .bar [role="tab"]:focus-visible { outline-offset: -3px; }
 .bar [role="tabpanel"] { padding-top: 2.2rem; }
@@ -51,6 +60,6 @@ dl > div { display: grid; grid-template-columns: 1fr 1.5fr; gap: .2rem 2rem; pad
   .top nav { position: fixed; z-index: 2; inset: auto 0 0; background: var(--bg); border-top: 1px solid var(--line); gap: 0; padding-bottom: env(safe-area-inset-bottom); } .top nav a { flex: 1 1 auto; text-align: center; padding: 1rem .2rem; font-size: .93rem; } .top nav a[aria-current] { background-position: top; font-weight: 600; }
   main { padding-bottom: 3rem; } .home { min-height: calc(100svh - 9rem); padding-block: .5rem 1.5rem; }
   .roles, .projects { grid-template-columns: minmax(0, 1fr); } .roles [role="tabpanel"] { min-height: 10.5rem; align-content: start; } .projects { gap: 2.6rem; }
-  .bar [role="tablist"] { gap: 1.3rem; } dl > div { grid-template-columns: 1fr; }
+  .bar [role="tablist"] { flex-wrap: wrap; gap: 0 1.3rem; } dl > div { grid-template-columns: 1fr; }
   .story { --at: 6px; } .story li { grid-template-columns: 1fr; padding-left: 1.9rem; padding-bottom: 2.6rem; } .story li > div { padding-left: 0; } .story h2 { font-size: 1.35rem; margin-top: .15rem; }
 }

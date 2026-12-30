@@ -16,7 +16,8 @@ export default function About() {
         { name: "Technical", content: skills(SKILLS) },
         { name: "AI", content: skills(AI_SKILLS) },
         { name: "Soft skills", content: skills(SOFT_SKILLS) },
-        { name: "Certificates", content: <List items={[...CERTIFICATES, ...RECOGNITION]} /> },
+        { name: "Certificates", content: <List items={CERTIFICATES} /> },
+        { name: "Recognition", content: <List items={RECOGNITION} /> },
       ]} />
     </main>
   );

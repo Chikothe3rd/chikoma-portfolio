@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Snippet from "@/components/Snippet";
 import Tabs from "@/components/Tabs";
 import { ME, ROLES } from "@/data/site";
 
@@ -14,7 +15,7 @@ export default function Home() {
       <h1>Hi, I’m Chikoma, a computing graduate in Lusaka, Zambia.</h1>
       <Tabs label="What I do" className="roles" tabs={ROLES.map((role) => ({
         name: role.name,
-        content: <><p>{role.proof}</p><p><Link href={role.href}>{role.link}</Link></p></>,
+        content: <><p>{role.proof}</p><p><Link href={role.href}>{role.link}</Link></p><Snippet code={role.code} output={role.output} /></>,
       }))} />
       <p className="actions"><a className="button" href={ME.cv}>Read my CV</a><span className="open">Open to graduate roles across Zambia</span></p>
     </main>
