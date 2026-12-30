@@ -17,9 +17,23 @@ export const SKILLS = [
   { name: "Design", items: "UI/UX prototyping, Adobe Photoshop, Canva Pro" },
 ];
 
+export const AI_SKILLS = [
+  { name: "Machine learning concepts", items: "Supervised and unsupervised learning, model evaluation, text embeddings and retrieval-augmented generation (RAG)" },
+  { name: "Prompt engineering", items: "Clear instructions, context and examples, then testing and refining the results" },
+  { name: "AI-driven security", items: "AI-assisted code review, finding exposed keys and testing access controls" },
+  { name: "AI-driven software development", items: "Building, testing, debugging and documenting with AI coding assistants, checked by automated tests" },
+];
+
+export const SOFT_SKILLS = [
+  { name: "Creating", items: "Innovation, creativity, initiative" },
+  { name: "Thinking", items: "Problem solving, critical thinking, attention to detail" },
+  { name: "Learning", items: "Tech savvy, fast learner, adaptability" },
+  { name: "Working with people", items: "Teamwork, clear communication, time management" },
+];
+
 export const CERTIFICATES = [
   { name: "ICTAZ Licentiate Member", from: "November 2026" },
-  { name: "Amazon Junior Software Developer", from: "Amazon" },
+  { name: "Amazon Junior Software Developer", from: "Training in progress on Coursera" },
   { name: "Microsoft IT Support Specialist", from: "December 2025" },
   { name: "Security Operations Center (SOC)", from: "Cisco, October 2025" },
   { name: "Adobe Graphic Designer", from: "September 2025" },
