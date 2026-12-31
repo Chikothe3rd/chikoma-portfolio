@@ -26,6 +26,7 @@ export const GROUPS: { name: string; projects: Project[] }[] = [
     projects: [
       { id: "zambia-services-guide", name: "Zambia Services Guide", what: "Which office to use, what papers to carry, how to start a business and how ZRA tax works.", built: "JavaScript, offline first", code: repo("zambia-services-guide"), live: "https://zambia-services-guide-chikoma.vercel.app" },
       { id: "sme-cyber-security", name: "Lock Up", what: "Finds break-in attempts, scam messages and weak spots for small businesses, and says what to do next.", built: "JavaScript, Node.js", code: repo("sme-cyber-security"), live: "https://sme-cyber-security-chikoma.vercel.app" },
+      { id: "vehicle-loan-records", name: "Vehicle Loan Records", what: "A Windows app for a lender: clients, loan approvals, payments, reports and backups. A public version of a system I built at work.", built: "C#, Windows Forms, SQLite", code: repo("vehicle-loan-records") },
       { id: "kantemba-shop-manager", name: "Kantemba", what: "Sales, stock, customer credit and profit for a small shop, from a phone with no internet.", built: "JavaScript, offline first", code: repo("kantemba-shop-manager"), live: "https://kantemba-shop-manager-chikoma.vercel.app" },
       { id: "school-management-system", name: "School Management System", what: "A daily register, marks, school fees and printable report cards.", built: "JavaScript", code: repo("school-management-system"), live: "https://school-management-system-chikoma.vercel.app" },
     ],
