@@ -18,7 +18,7 @@ export const PAGES = [
 ];
 
 export const ROLES = [
-  { name: "Software Engineer", proof: "I build web apps, APIs and command-line tools. Twelve are public, most with a live version you can try.", link: "See my projects", href: "/projects",
+  { name: "Software Engineer", proof: "I build web apps, APIs and command-line tools. Seventeen are public, most with a live version you can try.", link: "See my projects", href: "/projects",
     code: ["while (!perfect) {", "  build();", "  test();", "}"], output: "Still running. Perfect keeps moving." },
   { name: "IT Support", proof: "I gave Tier 1–2 support at Quest Financial Services: hardware, networks, user accounts, patching and backups.", link: "See my experience", href: "/experience",
     code: ["if (computer.isBroken) {", "  turnOff(computer);", "  turnOn(computer);", "}"], output: "Fixed. Please act surprised." },

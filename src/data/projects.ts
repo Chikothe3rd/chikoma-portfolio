@@ -17,7 +17,17 @@ export const GROUPS: { name: string; projects: Project[] }[] = [
     projects: [
       { id: "drillhole-explorer", name: "Drillhole Explorer", what: "Checks exploration drilling data for mistakes, draws each hole’s true path and lists its copper intercepts.", built: "JavaScript, SVG", code: repo("drillhole-explorer"), live: "https://drillhole-explorer-chikoma.vercel.app" },
       { id: "asm-safety-register", name: "ASM Safety Register", what: "Safety inspections for small-scale mines. It works with no signal and shows which site to visit first.", built: "JavaScript, offline first", code: repo("asm-safety-register"), live: "https://asm-safety-register-chikoma.vercel.app" },
+      { id: "asm-mineral-transport", name: "Ore Road", what: "Small-scale miners find the nearest market, ask for transport and share a truck to cut the cost.", built: "JavaScript, SVG, offline first", code: repo("asm-mineral-transport"), live: "https://asm-mineral-transport-chikoma.vercel.app" },
       { id: "data-quality-api", name: "Data Quality API", what: "Finds missing values, repeated rows and odd numbers in a CSV file before anyone relies on it.", built: "Python, FastAPI", code: repo("data-quality-api"), live: "https://data-quality-api-chikoma.vercel.app" },
+    ],
+  },
+  {
+    name: "Business and public services",
+    projects: [
+      { id: "zambia-services-guide", name: "Zambia Services Guide", what: "Which office to use, what papers to carry, how to start a business and how ZRA tax works.", built: "JavaScript, offline first", code: repo("zambia-services-guide"), live: "https://zambia-services-guide-chikoma.vercel.app" },
+      { id: "sme-cyber-security", name: "Lock Up", what: "Finds break-in attempts, scam messages and weak spots for small businesses, and says what to do next.", built: "JavaScript, Node.js", code: repo("sme-cyber-security"), live: "https://sme-cyber-security-chikoma.vercel.app" },
+      { id: "kantemba-shop-manager", name: "Kantemba", what: "Sales, stock, customer credit and profit for a small shop, from a phone with no internet.", built: "JavaScript, offline first", code: repo("kantemba-shop-manager"), live: "https://kantemba-shop-manager-chikoma.vercel.app" },
+      { id: "school-management-system", name: "School Management System", what: "A daily register, marks, school fees and printable report cards.", built: "JavaScript", code: repo("school-management-system"), live: "https://school-management-system-chikoma.vercel.app" },
     ],
   },
   {

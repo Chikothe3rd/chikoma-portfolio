@@ -4,7 +4,7 @@ import Tabs from "@/components/Tabs";
 import { GROUPS } from "@/data/projects";
 import { ME } from "@/data/site";
 
-export const metadata: Metadata = { title: "Projects", description: "Twelve projects by Chikoma Sakala, with live versions and public code." };
+export const metadata: Metadata = { title: "Projects", description: "Seventeen projects by Chikoma Sakala, with live versions and public code." };
 
 export default function Projects() {
   return (
